@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+cranenv/
+backend/cranenv/
+
+# Local environment/config
+.env
+.env.*
+
+# Databases and local runtime data
+*.db
+*.sqlite
+*.sqlite3
+backend/app/data/
+
+# Model and cache artifacts
+*.pt
+*.onnx
+*.engine
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

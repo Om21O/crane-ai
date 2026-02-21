@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+opencv-python
+numpy
+ultralytics
+websockets
+pydantic
+python-multipart
+asyncio

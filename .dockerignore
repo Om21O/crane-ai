@@ -1,0 +1,40 @@
+# Git and editor metadata
+.git
+.gitignore
+.vscode
+.idea
+
+# Python artifacts
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.pytest_cache
+**/.mypy_cache
+**/.ruff_cache
+
+# Virtual environments
+.venv
+venv
+cranenv
+backend/.venv
+backend/cranenv
+
+# Node artifacts
+**/node_modules
+frontend/dist
+
+# Logs and temp
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local data / databases / heavy artifacts
+backend/app/data
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+**/*.pt
+**/*.onnx
